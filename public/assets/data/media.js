@@ -10498,29 +10498,6 @@ window.mediaDatabase = {
       "sort_date": "2023-09-18"
     },
     {
-      "title": "Hikaru ga Shinda Natsu",
-      "title_eng": "The Summer Hikaru Died",
-      "title_romaji": "Hikaru ga Shinda Natsu",
-      "title_localized": "",
-      "id": 141833,
-      "url": "https://myanimelist.net/manga/141833/Hikaru_ga_Shinda_Natsu",
-      "year": "2021",
-      "score": 6,
-      "image": "https://cdn.myanimelist.net/images/manga/2/256448.jpg",
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Supernatural"
-      ],
-      "chapters": 0,
-      "volumes": 0,
-      "updated_at": 1692808101,
-      "status": "reading",
-      "start_date": "N/A",
-      "finish_date": "N/A",
-      "sort_date": "2023-08-23"
-    },
-    {
       "title": "Real",
       "title_eng": "Real",
       "title_romaji": "Real",
@@ -10659,6 +10636,29 @@ window.mediaDatabase = {
       "start_date": "2023-02-17",
       "finish_date": "N/A",
       "sort_date": "2023-02-17"
+    },
+    {
+      "title": "Hikaru ga Shinda Natsu",
+      "title_eng": "The Summer Hikaru Died",
+      "title_romaji": "Hikaru ga Shinda Natsu",
+      "title_localized": "",
+      "id": 141833,
+      "url": "https://myanimelist.net/manga/141833/Hikaru_ga_Shinda_Natsu",
+      "year": "2021",
+      "score": 7,
+      "image": "https://cdn.myanimelist.net/images/manga/2/256448.jpg",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Supernatural"
+      ],
+      "chapters": 51,
+      "volumes": 10,
+      "updated_at": 1692808101,
+      "status": "completed",
+      "start_date": "N/A",
+      "finish_date": "2026-11-08",
+      "sort_date": "2026-11-08"
     },
     {
       "title": "Inuyashiki",
