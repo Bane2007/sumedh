@@ -5992,12 +5992,12 @@ window.mediaDatabase = {
         "Comedy",
         "Ecchi"
       ],
-      "episodes": 3,
-      "updated_at": 1792584095,
+      "episodes": 4,
+      "updated_at": 1794142448,
       "status": "watching",
       "start_date": "N/A",
       "finish_date": "N/A",
-      "sort_date": "2026-10-21"
+      "sort_date": "2026-11-08"
     },
     {
       "title": "Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 3rd Season",
