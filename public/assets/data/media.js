@@ -10638,6 +10638,28 @@ window.mediaDatabase = {
       "sort_date": "2023-02-17"
     },
     {
+      "title": "Shihai Shoujo Kubaru-chan",
+      "title_eng": "",
+      "title_romaji": "Shihai Shoujo Kubaru-chan",
+      "title_localized": "",
+      "id": 160662,
+      "url": "https://myanimelist.net/manga/160662/Shihai_Shoujo_Kubaru-chan",
+      "year": "2023",
+      "score": 6,
+      "image": "https://cdn.myanimelist.net/images/manga/3/296717.jpg",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "chapters": 0,
+      "volumes": 0,
+      "updated_at": 1794403448,
+      "status": "completed",
+      "start_date": "N/A",
+      "finish_date": "2026-11-11",
+      "sort_date": "2026-11-11"
+    },
+    {
       "title": "Hikaru ga Shinda Natsu",
       "title_eng": "The Summer Hikaru Died",
       "title_romaji": "Hikaru ga Shinda Natsu",
