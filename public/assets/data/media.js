@@ -7906,6 +7906,27 @@ window.mediaDatabase = {
       "sort_date": "2023-08-03"
     },
     {
+      "title": "[Oshi no Ko]",
+      "title_eng": "[Oshi No Ko]",
+      "title_romaji": "[Oshi no Ko]",
+      "title_localized": "",
+      "id": 52034,
+      "url": "https://myanimelist.net/anime/52034/Oshi_no_Ko",
+      "year": "2023",
+      "score": 7,
+      "image": "https://cdn.myanimelist.net/images/anime/1812/134736.jpg",
+      "genres": [
+        "Award Winning",
+        "Drama"
+      ],
+      "episodes": 11,
+      "updated_at": 1690799185,
+      "status": "completed",
+      "start_date": "N/A",
+      "finish_date": "2023-07-31",
+      "sort_date": "2023-07-31"
+    },
+    {
       "title": "Kimetsu no Yaiba: Katanakaji no Sato-hen",
       "title_eng": "Demon Slayer: Kimetsu no Yaiba Swordsmith Village Arc",
       "title_romaji": "Kimetsu no Yaiba: Katanakaji no Sato-hen",
@@ -7966,27 +7987,6 @@ window.mediaDatabase = {
       ],
       "episodes": 12,
       "updated_at": 1690798676,
-      "status": "completed",
-      "start_date": "N/A",
-      "finish_date": "2023-07-31",
-      "sort_date": "2023-07-31"
-    },
-    {
-      "title": "[Oshi no Ko]",
-      "title_eng": "[Oshi No Ko]",
-      "title_romaji": "[Oshi no Ko]",
-      "title_localized": "",
-      "id": 52034,
-      "url": "https://myanimelist.net/anime/52034/Oshi_no_Ko",
-      "year": "2023",
-      "score": 7,
-      "image": "https://cdn.myanimelist.net/images/anime/1812/134736.jpg",
-      "genres": [
-        "Award Winning",
-        "Drama"
-      ],
-      "episodes": 11,
-      "updated_at": 1690799185,
       "status": "completed",
       "start_date": "N/A",
       "finish_date": "2023-07-31",
