@@ -5987,7 +5987,7 @@ window.mediaDatabase = {
       "url": "https://myanimelist.net/anime/61578/Seitokai_ni_mo_Ana_wa_Aru",
       "year": "2026",
       "score": 0,
-      "image": "https://cdn.myanimelist.net/images/anime/1877/160134.jpg",
+      "image": "https://cdn.myanimelist.net/images/anime/1810/159933.jpg",
       "genres": [
         "Comedy",
         "Ecchi"
