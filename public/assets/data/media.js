@@ -6000,27 +6000,6 @@ window.mediaDatabase = {
       "sort_date": "2026-11-08"
     },
     {
-      "title": "Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 3rd Season",
-      "title_eng": "The 100 Girlfriends Who Really, Really, Really, Really, Really Love You Season 3",
-      "title_romaji": "Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 3rd Season",
-      "title_localized": "",
-      "id": 62811,
-      "url": "https://myanimelist.net/anime/62811/Kimi_no_Koto_ga_Daidaidaidaidaisuki_na_100-nin_no_Kanojo_3rd_Season",
-      "year": "2026",
-      "score": 7,
-      "image": "https://cdn.myanimelist.net/images/anime/1755/159708.jpg",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "episodes": 11,
-      "updated_at": 1792401777,
-      "status": "watching",
-      "start_date": "2026-07-05",
-      "finish_date": "N/A",
-      "sort_date": "2026-07-05"
-    },
-    {
       "title": "Steel Ball Run: JoJo no Kimyou na Bouken",
       "title_eng": "Steel Ball Run: JoJo's Bizarre Adventure",
       "title_romaji": "Steel Ball Run: JoJo no Kimyou na Bouken",
@@ -6064,6 +6043,27 @@ window.mediaDatabase = {
       "start_date": "2022-09-01",
       "finish_date": "N/A",
       "sort_date": "2022-09-01"
+    },
+    {
+      "title": "Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 3rd Season",
+      "title_eng": "The 100 Girlfriends Who Really, Really, Really, Really, Really Love You Season 3",
+      "title_romaji": "Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 3rd Season",
+      "title_localized": "",
+      "id": 62811,
+      "url": "https://myanimelist.net/anime/62811/Kimi_no_Koto_ga_Daidaidaidaidaisuki_na_100-nin_no_Kanojo_3rd_Season",
+      "year": "2026",
+      "score": 7,
+      "image": "https://cdn.myanimelist.net/images/anime/1755/159708.jpg",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "episodes": 12,
+      "updated_at": 1798807040,
+      "status": "completed",
+      "start_date": "2026-07-05",
+      "finish_date": "2026-10-20",
+      "sort_date": "2026-10-20"
     },
     {
       "title": "Seihantai na Kimi to Boku 2nd Season",
